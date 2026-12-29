@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "veredito": { "type": "string", "enum": ["aprovado", "reprovado", "bloqueado"] },
+    "motivos": { "type": "array", "items": { "type": "string" } },
+    "evidencias": { "type": "string" },
+    "capturas": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["veredito", "motivos", "evidencias"]
+}

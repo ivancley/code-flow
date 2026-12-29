@@ -1,0 +1,14 @@
+{
+  "name": "code-flow",
+  "description": "Marketplace do plugin code-flow",
+  "owner": {
+    "name": "Ivancley Brito"
+  },
+  "plugins": [
+    {
+      "name": "code-flow",
+      "source": "./",
+      "description": "Do discovery à implementação sem supervisão, usando apenas o Claude Code"
+    }
+  ]
+}

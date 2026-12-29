@@ -1,0 +1,12 @@
+{
+  "name": "code-flow",
+  "description": "Do discovery à implementação sem supervisão: skills de discovery, arquitetura e planejamento no Claude Code e um script de terminal que implementa, valida e commita tarefa por tarefa",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ivancley Brito"
+  },
+  "homepage": "https://github.com/ivancley/code-flow",
+  "repository": "https://github.com/ivancley/code-flow",
+  "license": "MIT",
+  "keywords": ["workflow", "specs", "adr", "harness", "validator"]
+}

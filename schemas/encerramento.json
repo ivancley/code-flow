@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "resumo": { "type": "string" },
+    "mensagem_commit": { "type": "string" },
+    "arquivos": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["resumo", "mensagem_commit"]
+}

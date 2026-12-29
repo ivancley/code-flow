@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "achados": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "categoria": { "type": "string", "enum": ["seguranca", "complexidade"] },
+          "severidade": { "type": "string", "enum": ["grave", "moderado", "leve"] },
+          "local": { "type": "string" },
+          "descricao": { "type": "string" },
+          "sugestao": { "type": "string" }
+        },
+        "required": ["categoria", "severidade", "local", "descricao"]
+      }
+    },
+    "resumo": { "type": "string" },
+    "evidencias": { "type": "string" }
+  },
+  "required": ["achados", "resumo"]
+}

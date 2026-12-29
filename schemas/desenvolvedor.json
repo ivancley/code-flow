@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "status": { "type": "string", "enum": ["concluido", "bloqueado", "desvio"] },
+    "resumo": { "type": "string" },
+    "mensagem_commit": { "type": "string" },
+    "motivo": { "type": "string" },
+    "problemas": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["status", "resumo"]
+}

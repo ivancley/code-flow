@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "veredito": { "type": "string", "enum": ["aprovado", "reprovado"] },
+    "motivos": { "type": "array", "items": { "type": "string" } },
+    "evidencias": { "type": "string" },
+    "recomenda_recomecar": { "type": "boolean" },
+    "problemas": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["veredito", "motivos", "evidencias"]
+}
